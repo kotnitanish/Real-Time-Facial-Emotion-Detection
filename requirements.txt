@@ -1,0 +1,8 @@
+tensorflow
+opencv-python<5
+numpy
+
+# Optional dependencies for training/evaluation notebook (notebook9a15276c97.ipynb):
+# matplotlib
+# seaborn
+# scikit-learn
